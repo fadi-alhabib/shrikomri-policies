@@ -1,6 +1,6 @@
 # شريك عمري public policies
 
-Public HTML pages for the Google Play app شريك عمري (Shrik Omri), published by LimeByte.
+Public HTML pages for the Google Play app شريك عمري (Shrik Omri).
 
 - Privacy policy: https://fadi-alhabib.github.io/shrikomri-policies/privacy/
 - Account deletion: https://fadi-alhabib.github.io/shrikomri-policies/account-deletion/
