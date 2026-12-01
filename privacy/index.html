@@ -12,10 +12,15 @@
     article { background: #fff; border: 1px solid #dedee3; border-radius: 16px; padding: 24px; }
     h1, h2 { line-height: 1.3; }
     h1 { color: #8f2435; }
-    a { color: #8f2435; font-weight: 700; }
-    a:focus-visible { outline: 3px solid #d89aa5; outline-offset: 3px; }
+    a, button { color: #8f2435; font-weight: 700; }
+    button { background: #8f2435; color: #fff; border: 0; border-radius: 999px; padding: 12px 20px; cursor: pointer; }
+    a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 3px solid #d89aa5; outline-offset: 3px; }
     hr { border: 0; border-top: 1px solid #dedee3; margin: 32px 0; }
     nav { display: flex; flex-wrap: wrap; gap: 16px; margin-bottom: 24px; }
+    form { display: grid; gap: 16px; }
+    label { display: grid; gap: 6px; font-weight: 700; }
+    input, select, textarea { width: 100%; box-sizing: border-box; border: 1px solid #dedee3; border-radius: 12px; padding: 12px; font: inherit; background: transparent; color: inherit; }
+    .hp { position: absolute; left: -10000px; height: 0; overflow: hidden; }
     @media (prefers-color-scheme: dark) {
       body { background: #111114; color: #f4f4f5; }
       article { background: #1b1b20; border-color: #3a3a42; }
@@ -29,6 +34,7 @@
       <a href="https://fadi-alhabib.github.io/shrikomri-policies/privacy/">سياسة الخصوصية / Privacy</a>
       <a href="https://fadi-alhabib.github.io/shrikomri-policies/account-deletion/">حذف الحساب / Account deletion</a>
       <a href="https://fadi-alhabib.github.io/shrikomri-policies/child-safety/">معايير سلامة الأطفال / Child safety</a>
+      <a href="https://fadi-alhabib.github.io/shrikomri-policies/contact/">التواصل / Contact</a>
     </nav>
     <article>
       <section lang="ar" dir="rtl">
@@ -47,12 +53,12 @@
             <p>نستخدم Firebase للإشعارات، ومزودي البنية التحتية اللازمين لاستضافة واجهة API وقاعدة البيانات وذاكرة التخزين المؤقت والوسائط.</p><p>لا نبيع معلوماتك الشخصية.</p>
           </section><section>
             <h2>الاحتفاظ والحذف</h2>
-            <p>يؤدي حذف الحساب حاليًا إلى وسم الحساب كمحذوف وإبطال الجلسات وإزالة طلبات التواصل وتعطيل الأجهزة. قد تبقى سجلات الملف والدفعات لأغراض الأمان وتسوية النزاعات والمحاسبة والالتزامات القانونية.</p><p>يمكنك طلب الوصول أو التصحيح أو الحذف الإضافي من خلال وسيلة التواصل أدناه.</p>
+            <p>يؤدي حذف الحساب حاليًا إلى وسم الحساب كمحذوف وإبطال الجلسات وإزالة طلبات التواصل وتعطيل الأجهزة. قد تبقى سجلات الملف والدفعات لأغراض الأمان وتسوية النزاعات والمحاسبة والالتزامات القانونية.</p><p>يمكنك طلب الوصول أو التصحيح أو الحذف الإضافي من خلال نموذج التواصل.</p>
           </section><section>
             <h2>العمر والتواصل</h2>
             <p>الحد الأدنى للعمر هو 18 عامًا. تم آخر تحديث لهذه السياسة في 1 ديسمبر 2026.</p>
           </section>
-        <p>التواصل: <a href="mailto:support%40shrikomri.limebyte.org">support@shrikomri.limebyte.org</a></p>
+        <p>التواصل: <a href="https://fadi-alhabib.github.io/shrikomri-policies/contact/">نموذج التواصل</a></p>
       </section>
       <hr>
       <section lang="en" dir="ltr">
@@ -71,12 +77,12 @@
             <p>We use Firebase for notifications and messaging and infrastructure providers needed to host the API, database, cache, and media.</p><p>We do not sell personal information.</p>
           </section><section>
             <h2>Retention and deletion</h2>
-            <p>Deleting an account currently soft-deletes the account, invalidates sessions, removes connection requests, and disables devices. Profile and payment records may remain for security, dispute, accounting, and legal purposes.</p><p>You may request access, correction, or further deletion through the contact method below.</p>
+            <p>Deleting an account currently soft-deletes the account, invalidates sessions, removes connection requests, and disables devices. Profile and payment records may remain for security, dispute, accounting, and legal purposes.</p><p>You may request access, correction, or further deletion through the contact form.</p>
           </section><section>
             <h2>Age and contact</h2>
             <p>The minimum age is 18. This policy was last updated on December 1, 2026.</p>
           </section>
-        <p>Contact: <a href="mailto:support%40shrikomri.limebyte.org">support@shrikomri.limebyte.org</a></p>
+        <p>Contact: <a href="https://fadi-alhabib.github.io/shrikomri-policies/contact/">contact form</a></p>
       </section>
     </article>
   </main>
